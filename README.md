@@ -1,4 +1,4 @@
-![header](download.jpg)
+![header](Bunny🐇.jpg)
 
 # Hey, I'm Sathya 👋✨
 
