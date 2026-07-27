@@ -1,18 +1,10 @@
-<div align="center">
+![header](Bunny🐇.jpg)
 
-<img src="download.jpg" width="100%" alt="header"/>
+# Hey, I'm Sathya 👋✨
 
-<a href="https://github.com/Sathyabyte">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=28&pause=1000&color=F7A8C4&center=true&vCenter=true&width=435&lines=Hey%2C+I'm+Sathya!+%F0%9F%91%8B;BCA+(Hons)+Data+Science+Student;AI+%2F+ML+%2F+Deep+Learning+Explorer+%F0%9F%A4%96" alt="Typing SVG" />
-</a>
-
-
-
-![Profile Views](https://komarev.com/ghpvc/?username=Sathyabyte&color=f7a8c4&style=flat)
-
-
-
-</div>
+🎓 BCA (Hons) Data Science & AI/ML Student  
+💻 Exploring Artificial Intelligence, Machine Learning & Deep Learning  
+🌱 Learning, building, and experimenting with AI projects  
 
 ---
 
@@ -26,8 +18,12 @@ I enjoy exploring different areas of AI, from training machine learning models t
 
 ## 🧠 Areas I'm Exploring
 
-🤖 Artificial Intelligence &nbsp;•&nbsp; 📊 Machine Learning &nbsp;•&nbsp; 🧠 Deep Learning  
-👁️ Computer Vision &nbsp;•&nbsp; 💬 NLP &nbsp;•&nbsp; 📈 Data Science
+- 🤖 Artificial Intelligence
+- 📊 Machine Learning
+- 🧠 Deep Learning
+- 👁️ Computer Vision
+- 💬 Natural Language Processing
+- 📈 Data Science
 
 ---
 
@@ -45,20 +41,30 @@ I enjoy exploring different areas of AI, from training machine learning models t
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🧠 **[Brain Tumor Detection](https://github.com/Sathyabyte/Brain-Tumor-Detection)** | CNN-based MRI image classification (PyTorch) |
-| 🤖 **[NLP AI Chatbot](https://github.com/Sathyabyte/NLP-AI-Chatbot)** | Intent-based chatbot with voice support |
-| 😊 **[Face Emotion Detection](https://github.com/Sathyabyte/Face-Emotion-Detection)** | Real-time emotion classification (CNN + OpenCV) |
-| 👁️ **[Face Recognition System](https://github.com/Sathyabyte/Face-Recognition-System)** | Face detection & recognition (OpenCV LBPH) |
-| 🌱 **[Crop Recommendation System](https://github.com/Sathyabyte/Crop-Recommendation-System)** | ML model recommending crops from env. factors |
-| 💬 **[Sentiment Analysis](https://github.com/Sathyabyte/Sentiment-Analysis-VADER)** | Text sentiment analyzer using VADER |
+### 🧠 Brain Tumor Detection
+CNN-based MRI image classification system using PyTorch.
+
+### 🤖 NLP AI Chatbot
+An intent-based chatbot using Natural Language Processing with voice support.
+
+### 😊 Face Emotion Detection
+Real-time facial emotion classification using CNN and OpenCV.
+
+### 👁️ Face Recognition System
+Face detection and recognition system using OpenCV LBPH.
+
+### 🌱 Crop Recommendation System
+Machine learning model that recommends crops based on environmental factors.
+
+### 💬 Sentiment Analysis
+Text sentiment analyzer using VADER NLP.
 
 ---
 
 ## 📚 Currently Learning
 
 🌱 Improving my skills in:
+
 - Deep Learning architectures
 - AI model development
 - Real-world ML applications
@@ -68,25 +74,20 @@ I enjoy exploring different areas of AI, from training machine learning models t
 
 ## ✨ My Learning Journey
 
+```
 Learn → Build → Debug → Improve 🚀
-
-## 🌸 Fun Corner
-
-☕ Code    🐛 Debug    🧠 Learn something new    🚀 Build again
-
+```
 
 ---
 
-## 📊 GitHub Stats
+## 🌸 Fun Corner
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sathyabyte&show_icons=true&hide_border=true&title_color=F7A8C4&icon_color=F7A8C4&text_color=ffffff&bg_color=1a1a1a" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sathyabyte&hide_border=true&background=1a1a1a&ring=F7A8C4&fire=F7A8C4&currStreakLabel=F7A8C4" width="48%"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sathyabyte&layout=compact&hide_border=true&title_color=F7A8C4&text_color=ffffff&bg_color=1a1a1a" width="45%"/>
-</div>
+```
+☕ Code
+🐛 Debug
+🧠 Learn something new
+🚀 Build again
+```
 
 ---
 
@@ -94,8 +95,6 @@ Learn → Build → Debug → Improve 🚀
 
 💻 GitHub: [@Sathyabyte](https://github.com/Sathyabyte)
 
-<div align="center">
+---
 
 ⭐ Thanks for visiting my little corner of GitHub! ✨
-
-</div>
