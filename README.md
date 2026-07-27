@@ -1,4 +1,4 @@
-![header](Bunny🐇.jpg)
+![header](cutepixel.gif)
 
 # Hey, I'm Sathya 👋✨
 
