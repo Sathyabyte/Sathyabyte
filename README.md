@@ -41,25 +41,17 @@ I enjoy exploring different areas of AI, from training machine learning models t
 
 ## 🚀 Featured Projects
 
-### 🧠 Brain Tumor Detection
-CNN-based MRI image classification system using PyTorch.
-
-### 🤖 NLP AI Chatbot
-An intent-based chatbot using Natural Language Processing with voice support.
-
-### 😊 Face Emotion Detection
-Real-time facial emotion classification using CNN and OpenCV.
-
-### 👁️ Face Recognition System
-Face detection and recognition system using OpenCV LBPH.
-
-### 🌱 Crop Recommendation System
-Machine learning model that recommends crops based on environmental factors.
-
-### 💬 Sentiment Analysis
-Text sentiment analyzer using VADER NLP.
+| Project | Description |
+|---|---|
+| 🧠 **[Brain Tumor Detection](https://github.com/Sathyabyte/Brain-Tumor-Detection)** | CNN-based MRI image classification (PyTorch) |
+| 🤖 **[NLP AI Chatbot](https://github.com/Sathyabyte/NLP-AI-Chatbot)** | Intent-based chatbot with voice support |
+| 😊 **[Face Emotion Detection](https://github.com/Sathyabyte/Face-Emotion-Detection)** | Real-time emotion classification (CNN + OpenCV) |
+| 👁️ **[Face Recognition System](https://github.com/Sathyabyte/Face-Recognition-System)** | Face detection & recognition (OpenCV LBPH) |
+| 🌱 **[Crop Recommendation System](https://github.com/Sathyabyte/Crop-Recommendation-System)** | ML model recommending crops from env. factors |
+| 💬 **[Sentiment Analysis](https://github.com/Sathyabyte/Sentiment-Analysis-VADER)** | Text sentiment analyzer using VADER |
 
 ---
+
 
 ## 📚 Currently Learning
 
